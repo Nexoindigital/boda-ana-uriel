@@ -18,7 +18,7 @@ window.BODA = {
   ],
 
   galeria: { titulo: "Nuestra historia", subtitulo: "Gracias a Dios por cada momento juntos",
-             fotos: ["img/f00.jpg", "img/f1.jpg", "img/f2.jpg", "img/f3.jpg", "img/f4.jpg", "img/f5.jpg", "img/f6.jpg", "img/f7.jpg", "img/f8.jpg", "img/f9.jpg", "img/f10.jpg", "img/f11.jpg", "img/f12.jpg?v=2"] },
+             fotos: ["img/f00.jpg", "img/f1.jpg", "img/f3.jpg", "img/f4.jpg", "img/f5.jpg", "img/f6.jpg", "img/f7.jpg", "img/f8.jpg", "img/f9.jpg", "img/f10.jpg", "img/f11.jpg", "img/f12.jpg?v=2"] },
 
   padres: { encabezado: "Con la bendición de nuestras mamás", tituloNovia: "Mamá de la novia", tituloNovio: "Mamá del novio",
             novia: ["Sra. Magdalena Ramírez Santiago"], novio: ["Sra. Cristina Ramírez Delgado"] },
