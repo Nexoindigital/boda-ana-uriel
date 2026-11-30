@@ -13,7 +13,7 @@ window.BODA = {
   tema: { fondo: "#FAF8F3", tarjeta: "#FFFFFF", acento: "#556B2F", dorado: "#8C9A6B", texto: "#1C1C1A" },
 
   eventos: [
-    { tipo: "Ceremonia", icono: "anillos", hora: "12:00 PM", lugar: "Iglesia Presbiteriana Antioquía", direccion: "2ª Sur #104, Col. Cuauhtémoc", mapa: "https://www.google.com/maps/search/?api=1&query=Iglesia+Presbiteriana+Antioquia+2a+Sur+104+Santa+Rosa+Panzacola+Oaxaca" },
+    { tipo: "Ceremonia", icono: "anillos", hora: "12:00 PM", lugar: "Iglesia Nacional Presbiteriana Antioquía", direccion: "2ª Sur #104, Col. Cuauhtémoc", mapa: "https://www.google.com/maps/search/?api=1&query=Iglesia+Presbiteriana+Antioquia+2a+Sur+104+Santa+Rosa+Panzacola+Oaxaca" },
     { tipo: "Recepción", icono: "pastel", hora: "2:30 PM", lugar: "Jardín privado", direccion: "Calle Camino Real, San Andrés Ixtlahuaca", mapa: "https://maps.app.goo.gl/kWFfGPMq1Hoq41Np9" }
   ],
 
